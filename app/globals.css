@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+body { background: #0b0a1f; color: #f5f3ff; min-height: 100vh; }
+
+/* dawn sky */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(90% 45% at 50% 105%, rgba(251,146,60,.45), transparent 70%),
+    radial-gradient(60% 40% at 90% 0%, rgba(99,102,241,.35), transparent 70%),
+    radial-gradient(50% 35% at 0% 35%, rgba(217,70,239,.18), transparent 70%),
+    linear-gradient(180deg, #0b0a1f 0%, #15102e 60%, #241235 100%);
+}
+
+.glass {
+  background: rgba(255,255,255,.055);
+  border: 1px solid rgba(255,255,255,.1);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* calendar months become cards */
+main section {
+  background: rgba(255,255,255,.05);
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 1.5rem;
+  padding: .75rem;
+}
+
+button:focus-visible, a:focus-visible { outline: 2px solid #fdba74; outline-offset: 2px; }
