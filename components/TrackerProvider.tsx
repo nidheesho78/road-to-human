@@ -70,7 +70,7 @@ export default function TrackerProvider({ children }: { children: React.ReactNod
         <h1 className="text-4xl font-extrabold">Road to HUMAN</h1>
         <p className="mb-6 mt-2 text-white/60">32 days. Sign in to start.</p>
         <button className="min-h-12 w-full rounded-full bg-orange-300 font-semibold text-indigo-950"
-          onClick={() => signInWithPopup(auth, new GoogleAuthProvider()).catch(() => alert("Sign-in failed."))}>
+          onClick={() => signInWithPopup(auth, new GoogleAuthProvider()).catch((e) => alert(e.code + "\n" + e.message))}>
           Continue with Google
         </button>
       </div>
